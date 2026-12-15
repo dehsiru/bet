@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="el" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Arbitrage Scanner</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<main class="login">
+    <form class="filters" method="post" th:action="@{/login}">
+        <h2>Arbitrage scanner</h2>
+        <label>Κωδικός
+            <input type="password" name="password" autofocus required autocomplete="current-password">
+        </label>
+        <div class="errors" th:if="${error}">Λάθος κωδικός.</div>
+        <button type="submit">Είσοδος</button>
+    </form>
+</main>
+</body>
+</html>
